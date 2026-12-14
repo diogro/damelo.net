@@ -44,7 +44,7 @@ links:
   url: /publication/eqtl/2023.05.20.541576.full.pdf
 url_pdf: ''
 url_code: ''
-url_dataset: 'https://drosophilaeqtl.org'
+url_dataset: 'https://doi.org/10.17617/3.8JLETW'
 url_poster: ''
 url_project: ''
 url_slides: ''

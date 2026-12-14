@@ -34,7 +34,6 @@ featured: true
 
 url_pdf: 'publication/SBM/SBM.pdf'
 url_code: 'https://github.com/ayroles-lab/SBM-tools'
-url_dataset: 'https://drosophilaeqtl.org'
 url_poster: ''
 url_project: ''
 url_slides: ''
