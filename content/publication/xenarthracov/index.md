@@ -32,7 +32,7 @@ tags: [Covariance matrix, P-matrix, canidae, eigenvalue variance, skull]
 # Display this page in the Featured widget?
 featured: true
 
-url_pdf: 'publication/integrationmeasures/Hubbe_etal_2016.pdf'
+url_pdf: 'publication/xenarthracov/Hubbe_et_al_2016.pdf'
 url_code: ''
 url_dataset: ''
 url_poster: ''
