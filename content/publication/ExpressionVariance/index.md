@@ -39,7 +39,7 @@ links:
   url: https://doi.org/10.1101/2022.11.15.516646
 - name: Preprint PDF
   url: /publication/expressionvariance/Wolf_etal_2023.pdf
-url_pdf: 'https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1010833&type=printable'
+url_pdf: 'publication/expressionvariance/Wolf_etal_2023_PLOSGenetics.pdf'
 url_code: 'https://github.com/ayroles-lab/expressionVariance-code'
 url_dataset: ''
 url_poster: ''
