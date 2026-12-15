@@ -1,0 +1,36 @@
+{{/* Keep entries from overlapping on the full publications page.
+
+     Wowchemy positions the entries once, with Isotope, when the page loads. The
+     figures load later, as the reader scrolls, and make some entries taller, so
+     the list has to be laid out again whenever an entry changes height. */}}
+{{ if and (eq .Kind "section") (eq .Section "publication") }}
+<script>
+  (function () {
+    const list = document.getElementById('container-publications');
+    if (!list || !window.ResizeObserver) return;
+
+    const heights = new Map();
+    const observer = new ResizeObserver(function (entries) {
+      let changed = false;
+      entries.forEach(function (entry) {
+        const height = entry.target.offsetHeight;
+        // Height 0 means the entry was hidden by a filter, which Isotope handles itself
+        if (!height) return;
+        if (heights.get(entry.target) !== height) changed = true;
+        heights.set(entry.target, height);
+      });
+
+      const isotope = window.jQuery && window.jQuery(list).data('isotope');
+      if (!changed || !isotope) return;
+      // Move the entries straight to their new places, without animation
+      isotope.options.layoutInstant = true;
+      isotope.layout();
+      delete isotope.options.layoutInstant;
+    });
+
+    list.querySelectorAll('.isotope-item').forEach(function (item) {
+      observer.observe(item);
+    });
+  })();
+</script>
+{{ end }}
