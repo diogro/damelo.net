@@ -39,7 +39,7 @@ divergence. We explore potential resolutions to this paradox, including the role
 and the possibility that G-matrix structure reﬂects past selective pressures. This synthesis highlights the ongoing importance
 of multivariate quantitative genetics in understanding both micro- and macroevolution.'
 
-tags: [Development, Genetic architecture, Modularity, Morphological integration, Pleiotropy, QTL mapping, Quantitative traits, Selection]
+tags: [quantitative genetics, G-matrix, P-matrix, M-matrix, Pleiotropy, linkage disequilibrium, Genetic architecture, macroevolution]
 
 # Display this page in the Featured widget?
 featured: false
