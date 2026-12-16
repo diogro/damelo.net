@@ -1,0 +1,8 @@
+# Replaces one of the theme's texts
+- id: btn_source
+  translation: Article page
+# Texts added by this site; the rest come from the theme.
+- id: doi_copy
+  translation: Copy DOI
+- id: doi_copied
+  translation: DOI copied

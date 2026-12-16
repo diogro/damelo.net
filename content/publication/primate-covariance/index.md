@@ -45,7 +45,7 @@ url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://doi.org/10.64898/2026.09.09.748908'
+url_source: ''
 url_video: ''
 
 # Featured image

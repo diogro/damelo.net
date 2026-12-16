@@ -46,7 +46,7 @@ url_dataset: ''
 url_poster: ''
 url_project: ''
 url_slides: ''
-url_source: 'https://doi.org/10.1093/evlett/qrag039'
+url_source: ''
 url_video: ''
 
 # Featured image

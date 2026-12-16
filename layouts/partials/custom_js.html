@@ -34,3 +34,29 @@
   })();
 </script>
 {{ end }}
+
+{{/* Copy a paper's DOI with its "Copy DOI" button (see page_links.html). */}}
+<script>
+  document.addEventListener('click', async function (event) {
+    const button = event.target.closest('.js-copy-doi');
+    if (!button || button.classList.contains('copied')) return;
+
+    try {
+      await navigator.clipboard.writeText(button.dataset.doi);
+    } catch (error) {
+      // No clipboard access: show the DOI so it can be copied by hand
+      window.prompt(button.textContent.trim(), button.dataset.doi);
+      return;
+    }
+
+    const icon = button.querySelector('i');
+    button.classList.add('copied');
+    button.setAttribute('aria-label', button.dataset.copied);
+    icon.className = 'fas fa-check mr-1';
+    setTimeout(function () {
+      button.classList.remove('copied');
+      button.removeAttribute('aria-label');
+      icon.className = 'far fa-copy mr-1';
+    }, 1800);
+  });
+</script>
